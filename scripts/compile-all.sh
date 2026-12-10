@@ -56,6 +56,10 @@ for json_file in "$DAILY_DIR"/*.json; do
 
   empresa=$(basename "$json_file" .json)
   tex_rel=$(jq -r '.cv_tex' "$json_file")
+  if [ "$tex_rel" = "null" ]; then
+    echo "·  $empresa — no CV (cv_tex null: platform profile, e.g. Gupy)"
+    continue
+  fi
   tex_file="$BASE_DIR/$tex_rel"
   pdf_file="${tex_file%.tex}.pdf"
 

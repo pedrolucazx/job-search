@@ -60,6 +60,12 @@ Use `rules/job-evaluation.md`, with the full description in hand:
 
 ### 3. Generate the CV
 
+**Gupy (`*.gupy.io`): skip this step.** Gupy applies with the candidate's
+platform profile and never asks for a CV upload, so a `.tex` there is wasted
+tokens and compile time. The gate (2.5) still runs, the form answers (4.5)
+still apply, and step 4 still saves the metadata, with `"cv_tex": null`.
+`compile-all.sh` skips it, and `/confirm` treats it as `CV? = No`.
+
 Read `rules/cv-rules.md` + `profile/candidate.yaml` +
 `templates/cv_template.tex`.
 

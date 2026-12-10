@@ -190,6 +190,11 @@ later — this system never applies on its own). Only jobs with score ≥ 60%:
 1  │ Company X │ Mid-level BE    │ ...              │ 82%   │ AWS     │ Yes
 ```
 
+Gupy rows (`*.gupy.io`) are always `CV? = No`: Gupy applies with the
+platform profile and never asks for an upload. Send them through
+`apply-batch.md` anyway when the gate or the form answers are wanted; it
+skips the `.tex` for them.
+
 ## 5. Ask
 
 > "Which numbers do you want to apply to today? (e.g. 1,2,3,4,8,10,20) or
